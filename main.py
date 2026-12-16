@@ -88,6 +88,7 @@ def main():
 
 
 assert solve(b"1\n2 1 1\n0\n0 1 7\n") == "2 7\n"
+assert solve(b"1\n3 2 1\n0\n0 1 5\n1 2 6\n") == "3 16\n"
 
 if __name__ == "__main__":
     main()
